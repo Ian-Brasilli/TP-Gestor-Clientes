@@ -8,10 +8,7 @@ CREATE TABLE clientes (
     documento VARCHAR(20) NOT NULL UNIQUE,
     telefono VARCHAR(20),
     correo VARCHAR(100),
-    domicilio VARCHAR(150),
-    activo BOOLEAN DEFAULT TRUE, -- TRUE = Activo, FALSE = Eliminado (Baja lógica)
-    fecha_alta TIMESTAMP DEFAULT CURRENT_TIMESTAMP, -- Auditoría
-    fecha_modificacion TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP -- Auditoría
+    domicilio VARCHAR(150)
 );
 
 INSERT INTO clientes (nombre, apellido, documento, telefono, correo, domicilio, activo) 
